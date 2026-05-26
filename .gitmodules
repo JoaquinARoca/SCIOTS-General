@@ -1,0 +1,21 @@
+[submodule "RSA-TS"]
+	path = RSA-TS
+	url = https://github.com/JoaquinARoca/RSA-TS.git
+[submodule "SCIOTS-energetica"]
+	path = SCIOTS-energetica
+	url = https://github.com/JoaquinARoca/SCIOTS-energetica.git
+[submodule "SCIOTS-agregador"]
+	path = SCIOTS-agregador
+	url = https://github.com/JoaquinARoca/SCIOTS-agregador.git
+[submodule "SCIOTS-externa"]
+	path = SCIOTS-externa
+	url = https://github.com/JoaquinARoca/SCIOTS-externa.git
+[submodule "SCIOTS-documentation"]
+	path = SCIOTS-documentation
+	url = https://github.com/JoaquinARoca/SCIOTS-documentation.git
+[submodule "SCIOTS-device"]
+	path = SCIOTS-device
+	url = https://github.com/mcgonzalc/SCIOTS-device.git
+[submodule "proyecto-devops-global"]
+	path = proyecto-devops-global
+	url = https://github.com/Dramasqueen1945/proyecto-devops-global.git
